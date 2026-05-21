@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  background: #262624;
+  color: #f5f4ee;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+  font-feature-settings: 'cv11', 'ss01', 'ss03';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #4d4c49;
+  border-radius: 999px;
+  border: 2px solid #262624;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #605e5a;
+}
+
+input:-webkit-autofill,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px #30302e inset;
+  -webkit-text-fill-color: #f5f4ee;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+select,
+option {
+  background-color: #30302e;
+  color: #f5f4ee;
+}
+
+option {
+  padding: 6px 8px;
+}
+
+select:focus option {
+  background-color: #30302e;
+}
+
+.logo-dark-invert {
+  filter: brightness(0) invert(0.88);
+}
+
+@keyframes autopilot-click-ping {
+  0% {
+    transform: scale(0.5);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+@keyframes cert-row-glow {
+  0% {
+    background-color: rgba(217, 119, 87, 0.22);
+  }
+  50% {
+    background-color: rgba(217, 119, 87, 0.10);
+  }
+  100% {
+    background-color: rgba(217, 119, 87, 0.22);
+  }
+}
+
+.cert-row-fresh {
+  position: relative;
+}
+
+.cert-row-fresh > td {
+  animation: cert-row-glow 2.2s ease-in-out infinite;
+  border-top: 1px solid rgba(217, 119, 87, 0.6);
+  border-bottom: 1px solid rgba(217, 119, 87, 0.6);
+}
+
+.cert-row-fresh > td:first-child {
+  border-left: 3px solid #d97757;
+  box-shadow: -1px 0 0 0 #d97757;
+}
+
+.cert-row-fresh:hover > td {
+  background-color: rgba(217, 119, 87, 0.28) !important;
+}

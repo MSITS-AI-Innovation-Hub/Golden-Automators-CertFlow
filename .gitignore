@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build output
+dist/
+frontend/dist/
+
+# Claude Code internals
+.claude/
+**/.claude/
+
+# Internal planning docs
+docs/
+meeting_transcript.md
+certflow_pptx.html
+
+# Source assets / working files
+pics/
+*.pptx
+*.docx
+*.pdf
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db

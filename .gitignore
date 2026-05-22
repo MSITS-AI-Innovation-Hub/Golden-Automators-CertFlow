@@ -10,8 +10,11 @@ frontend/dist/
 .claude/
 **/.claude/
 
-# Internal planning docs
-docs/
+# Internal planning docs (not for public repo)
+docs/0*.md
+docs/0*.pdf
+docs/README.md
+docs/README.pdf
 meeting_transcript.md
 certflow_pptx.html
 
